@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    align-items: center;
+    display: flex;
+}
+
+.container {
+    margin: auto;
+    padding: 2rem; 
+    box-shadow: 0 0 0.7rem rgba(8, 8, 8, 0.5);
+    border-radius: 1rem;
+    max-width: 80%;
+    /* max-height: 80%; */
+    display: flex;
+    flex-direction: column;
+    background-color: chocolate;
+}
+
+p{
+    margin-bottom: 1rem;
+    color: white;
+}
+
+#qrText{
+   margin-bottom: 1rem; 
+   height: 2.5rem; 
+   border-radius: 0.3rem;
+   border-width: thin;
+}
+
+/* #qrText:hover{
+    cursor: pointer;
+    background-color: blue;
+    color: white; 
+} */
+
+#qrImage{
+  margin-bottom: 1rem;  
+}
+
+button{
+    /* margin-bottom: 1rem;  */
+   height: 2.5rem; 
+   border-radius: 0.3rem; 
+   border-width: thin;
+   background-color: blue;
+   color: white;
+}
+
+button:hover{
+    cursor: pointer;
+}
